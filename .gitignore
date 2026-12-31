@@ -27,3 +27,6 @@ README.txt
 
 # graphify knowledge-graph output (generated locally)
 graphify-out/
+
+# Local scratch, output, debug, logs, and snapshots
+/var/
